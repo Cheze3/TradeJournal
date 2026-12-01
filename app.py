@@ -51,7 +51,8 @@ def upload_page(url: str) -> None:
     st.header("Update data")
     st.write("Upload the price history files downloaded from CafeF (.xlsx). "
              "You can select several files at once. Days already stored are refreshed "
-             "with the values in the new file; nothing is deleted.")
+             "with the values in the new file; nothing is deleted."
+             "Link to CafeF: https://cafef.vn/du-lieu/lich-su-giao-dich/hose/all-1.chn")
 
     key = st.session_state.setdefault("uploader_key", 0)
     files = st.file_uploader("CafeF files", type=["xlsx"], accept_multiple_files=True,
